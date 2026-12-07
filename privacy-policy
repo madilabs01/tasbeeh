@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="سياسة الخصوصية لتطبيق SoilMaster Lab: البيانات التي نجمعها، وكيف نستخدمها ونحميها، وحقوقك فيها.">
+    <title>سياسة الخصوصية - SoilMaster Lab</title>
+    <style>
+        :root {
+            --bg: #f3f4f5;
+            --surface: #ffffff;
+            --ink: #1f2328;
+            --text: #444b53;
+            --muted: #6b737c;
+            --line: #e1e4e8;
+            --accent: #8a5a2b;
+            --accent-soft: #f1e6da;
+            color-scheme: light;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #14161a;
+                --surface: #1c1f24;
+                --ink: #f0f2f4;
+                --text: #c3c8ce;
+                --muted: #8f979f;
+                --line: #2d3238;
+                --accent: #d0a06c;
+                --accent-soft: #2a2218;
+                color-scheme: dark;
+            }
+        }
+
+        * { box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+        }
+
+        body {
+            margin: 0;
+            padding: 24px 16px;
+            background: var(--bg);
+            color: var(--text);
+            font-family: "Segoe UI", "Noto Sans Arabic", Tahoma, system-ui, sans-serif;
+            font-size: 17px;
+            line-height: 1.9;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 40px 44px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            color: var(--ink);
+            font-size: 28px;
+            line-height: 1.4;
+        }
+
+        .meta {
+            margin: 0 0 28px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid var(--accent);
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        h2 {
+            margin: 36px 0 10px;
+            padding-right: 14px;
+            border-right: 4px solid var(--accent);
+            color: var(--ink);
+            font-size: 20px;
+            line-height: 1.5;
+        }
+
+        p { margin: 0 0 14px; }
+
+        ul {
+            margin: 0 0 14px;
+            padding-right: 22px;
+        }
+
+        li { margin-bottom: 10px; }
+
+        li::marker { color: var(--accent); }
+
+        strong { color: var(--ink); }
+
+        a {
+            color: var(--accent);
+            text-underline-offset: 3px;
+        }
+
+        a:hover { text-decoration-thickness: 2px; }
+
+        a:focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 3px;
+            border-radius: 2px;
+        }
+
+        .toc {
+            margin: 0 0 8px;
+            padding: 16px 20px;
+            background: var(--accent-soft);
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        .toc p { margin: 0 0 6px; color: var(--ink); font-weight: 600; }
+
+        .toc ol {
+            margin: 0;
+            padding-right: 20px;
+            columns: 2;
+            column-gap: 32px;
+        }
+
+        .toc li { margin-bottom: 4px; break-inside: avoid; }
+
+        .footer {
+            margin-top: 44px;
+            padding-top: 20px;
+            border-top: 1px solid var(--line);
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .footer p { margin: 0; }
+
+        @media (max-width: 600px) {
+            body { padding: 12px 8px; font-size: 16px; }
+            .container { padding: 24px 20px; border-radius: 8px; }
+            h1 { font-size: 23px; }
+            h2 { font-size: 18px; }
+            .toc ol { columns: 1; }
+        }
+
+        @media print {
+            body { padding: 0; background: #fff; color: #000; font-size: 12pt; }
+            .container { max-width: none; padding: 0; border: 0; }
+            .toc { display: none; }
+            a { color: #000; }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container">
+        <h1>سياسة الخصوصية لتطبيق SoilMaster Lab</h1>
+        <p class="meta">تاريخ النشر: <time datetime="2026-10-05">5 أكتوبر 2026</time></p>
+
+        <p>نحن في تطبيق <strong>SoilMaster Lab</strong> نلتزم بحماية خصوصية مستخدمينا. توضح سياسة الخصوصية هذه نوع البيانات التي قد نجمعها، وكيف نستخدمها ونحميها عند استخدامك لتطبيقنا الهندسي والمعملي.</p>
+
+        <nav class="toc" aria-label="محتويات الصفحة">
+            <p>المحتويات</p>
+            <ol>
+                <li><a href="#data-collected">المعلومات التي نجمعها</a></li>
+                <li><a href="#third-party">الأطراف الثالثة وإعلانات Google AdMob</a></li>
+                <li><a href="#data-use">استخدام البيانات</a></li>
+                <li><a href="#your-rights">حقوقك وحذف بياناتك</a></li>
+                <li><a href="#children">خصوصية الأطفال</a></li>
+                <li><a href="#security">أمان البيانات</a></li>
+                <li><a href="#changes">التغييرات على السياسة</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ol>
+        </nav>
+
+        <section id="data-collected">
+            <h2>1. المعلومات التي نجمعها</h2>
+            <p>قد يجمع التطبيق بعض البيانات الأساسية لمساعدتك في إدارة المشاريع والجسات والتقارير الهندسية:</p>
+            <ul>
+                <li><strong>بيانات الحساب:</strong> البريد الإلكتروني واسم المستخدم عند تسجيل الدخول أو مزامنة البيانات.</li>
+                <li><strong>بيانات المشاريع والجسات:</strong> أسماء المشاريع، ومواقع الجسات، وأرقام العينات التي تُدخلها يدوياً لحساب نتائج اختبارات التربة والأسفلت (مثل Proctor وCBR وMarshall).</li>
+                <li><strong>البيانات التقنية:</strong> معلومات عن الجهاز ونظام التشغيل وسجلات الأعطال، لضمان استقرار التطبيق وحل الأخطاء.</li>
+            </ul>
+        </section>
+
+        <section id="third-party">
+            <h2>2. خدمات الأطراف الثالثة وإعلانات Google AdMob</h2>
+            <p>يستخدم التطبيق خدمات إعلانية من Google (مثل Google AdMob) لعرض الإعلانات. قد تستخدم شبكات الإعلانات معرّفات الجهاز أو ملفات تعريف الارتباط (Cookies) لجمع معلومات غير شخصية بهدف تحسين الإعلانات المعروضة.</p>
+            <p>يمكنك التحكم في تخصيص الإعلانات أو إعادة ضبط معرّف الإعلانات من إعدادات جهازك. ولمعرفة المزيد عن كيفية استخدام Google للبيانات، راجع <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">سياسة الخصوصية لإعلانات Google</a>.</p>
+        </section>
+
+        <section id="data-use">
+            <h2>3. استخدام البيانات</h2>
+            <p>نستخدم البيانات التي نجمعها للأغراض التالية فقط:</p>
+            <ul>
+                <li>إدارة وحفظ نتائج الاختبارات والتقارير الهندسية الخاصة بك، محلياً أو سحابياً بحسب اختيارك.</li>
+                <li>تحسين أداء التطبيق وتطوير ميزات هندسية جديدة.</li>
+                <li>عرض إعلانات عبر شبكة AdMob لدعم استمرار التطبيق.</li>
+            </ul>
+        </section>
+
+        <section id="your-rights">
+            <h2>4. حقوقك وحذف بياناتك</h2>
+            <p>يمكنك في أي وقت طلب الاطلاع على بياناتك أو تصحيحها أو حذف حسابك وجميع بياناته المرتبطة به، وذلك بمراسلتنا على البريد الإلكتروني الموضح في قسم «تواصل معنا». سنرد على طلبك خلال مدة معقولة.</p>
+            <p>البيانات المخزّنة محلياً على جهازك يمكنك حذفها بنفسك بإزالة التطبيق أو مسح بياناته من إعدادات الجهاز.</p>
+        </section>
+
+        <section id="children">
+            <h2>5. خصوصية الأطفال</h2>
+            <p>التطبيق موجّه للعاملين والمهتمين بالمجال الهندسي، وليس موجهاً للأطفال دون سن 13 عاماً، ولا نجمع عمداً أي بيانات شخصية منهم. إذا علمت أن طفلاً زوّدنا ببيانات شخصية، فراسلنا لنحذفها.</p>
+        </section>
+
+        <section id="security">
+            <h2>6. أمان البيانات</h2>
+            <p>نتخذ إجراءات تقنية وتنظيمية مناسبة لحماية بياناتك من الوصول غير المصرّح به أو التعديل أو الإفصاح. تُنقل البيانات عبر بروتوكولات مشفّرة (HTTPS/SSL).</p>
+        </section>
+
+        <section id="changes">
+            <h2>7. التغييرات على سياسة الخصوصية</h2>
+            <p>قد نحدّث سياسة الخصوصية من وقت لآخر لأسباب قانونية أو تنظيمية. سننشر أي تعديلات على هذه الصفحة، وننصحك بمراجعتها بشكل دوري.</p>
+        </section>
+
+        <section id="contact">
+            <h2>8. تواصل معنا</h2>
+            <p>إذا كانت لديك أي أسئلة حول سياسة الخصوصية، فراسلنا على البريد الإلكتروني:</p>
+            <p><a href="mailto:a.madi.labs@gmail.com">a.madi.labs@gmail.com</a></p>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2026 SoilMaster Lab. جميع الحقوق محفوظة.</p>
+        </footer>
+    </main>
+
+</body>
+</html>
